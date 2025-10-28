@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Thirsti - Payment Gateway</title>
+    <link rel="stylesheet" href="payment.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">THIRSTI</div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <span class="icon">🔍</span>
+            <span class="icon">🛒</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-title">
+            <h1>PAYMENT GATEWAY</h1>
+        </div>
+
+        <div class="payment-container">
+            <!-- Left Sidebar: Payment Methods -->
+            <div class="payment-sidebar">
+                <h3>PAY WITH</h3>
+                <div class="payment-option selected">
+                    <span class="icon">💳</span>
+                    <span>Card</span>
+                </div>
+                <div class="payment-option">
+                    <span class="icon">📱</span>
+                    <span>Scan to Pay</span>
+                </div>
+                <div class="payment-option">
+                    <span class="icon">📸</span>
+                    <span>SnapScan</span>
+                </div>
+                <div class="payment-option">
+                    <span class="icon">🏦</span>
+                    <span>EFT</span>
+                </div>
+            </div>
+
+            <!-- Right Panel: Payment Form -->
+            <div class="payment-form">
+                <div class="customer-info">
+                    <div class="info-header">
+                        <div class="bank-logo">T</div>
+                        <div class="customer-details">
+                            <div class="email">customer@example.com</div>
+                            <div class="amount">Pay <strong>ZAR 26</strong></div>
+                        </div>
+                    </div>
+                    <div class="test-badge">TEST</div>
+                </div>
+
+                <div class="instructions">
+                    Use any of the options below to test the payment flow
+                </div>
+
+                <div class="status-options">
+                    <label>
+                        <input type="radio" name="status" value="success" checked />
+                        Success
+                    </label>
+                    <label>
+                        <input type="radio" name="status" value="auth" />
+                        Bank Authentication
+                    </label>
+                    <label>
+                        <input type="radio" name="status" value="declined" />
+                        Declined
+                    </label>
+                </div>
+
+                <button class="pay-button">Pay ZAR 26</button>
+
+                <div class="change-card">
+                    <a href="#">Use another card</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (your provided code) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>THIRSTI</h3>
+                    <p>Pure. Fresh. Water. Sourced from nature’s finest springs.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@thirsti.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Address: 123 Hydration Blvd, Water City</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Thirsti. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="payment.js"></script>
+</body>
+</html>
